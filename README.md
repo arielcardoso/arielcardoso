@@ -1,7 +1,5 @@
 ### Hi there 👋
 
-📖 Currently learning Flutter.
-
 💎 Working on UI Projects and DesignOps.
 
 <!--
